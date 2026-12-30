@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td width="180" align="center">
-<img src="./assets/shailendra-profile.webp" width="160" alt="Shailendra Sethiya" />
+<img src="./BeautyPlus_20200404131352159_save.jpg" width="160" alt="Shailendra Sethiya" />
 </td>
 <td>
 <h2>Senior Software Engineer | UI Architect</h2>
