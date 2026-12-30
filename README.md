@@ -1,40 +1,121 @@
-### Hi<img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="10px"> I'm Shailendra Sethiya
+# 👋 Hi, I'm Shailendra Sethiya
 
-![image](https://user-images.githubusercontent.com/26058501/119227933-04e5f080-bb2e-11eb-9136-bebffc21db25.png)
+<table>
+<tr>
+<td width="180" align="center">
+<img src="./assets/shailendra-profile.webp" width="160" alt="Shailendra Sethiya" />
+</td>
+<td>
+<h2>Senior Software Engineer | UI Architect</h2>
+<h3>MERN Stack Developer | Generative AI | Agentic AI</h3>
 
-👨🏼‍💻 Technology leader with 10+ years of hands-on experience in designing, developing, and delivering scalable enterprise applications across Web, Cloud, AI, and Full-Stack ecosystems. Expertise in React.js, JavaScript/TypeScript, Node.js, Express.js, Micro Frontends, Cloud Technologies, DevOps, AI Engineering, and ML Engineering.
+Building scalable applications and intelligent digital experiences.
 
-Strong experience in driving complete software development lifecycle activities from requirement gathering, solution architecture, technical design, development, testing, deployment, and production support. Passionate about building high-performance, secure, and user-centric applications while leveraging modern AI technologies to improve developer productivity and business outcomes.
+<a href="https://www.linkedin.com/in/shailendrasethiya/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" /></a>
+<a href="mailto:shailendrasethiya@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" /></a>
+</td>
+</tr>
+</table>
 
-Experienced in developing scalable APIs, integrating databases, designing responsive user interfaces, implementing secure SDLC practices, and delivering solutions using Agile methodologies.
+---
 
-### 🔎 Relevant Keywords:
-★React.js, TypeScript, JavaScript, Next.js, React Hooks, Redux Toolkit, Node.js, Express.js, REST API, Micro Frontends, HTML5, CSS3, Tailwind CSS, MongoDB, MySQL, Redis, AWS, Docker, Jenkins, CI/CD, GitHub Actions, Jest, React Testing Library, Agile, Scrum, Jira, Confluence, DevOps, LLM, Generative AI, Prompt Engineering, RAG, AI Agents, Agentic AI, LangChain, LangGraph, MCP, Machine Learning, Secure SDLC, System Design, Cloud Computing.
+## 🚀 About Me
 
-### 📘Learning Enthusiasm:
-★ I like to explore and implement new technologies and have implemented new technologies in projects before. I like to read technical articles and blogs to keep myself updated.
+Technology professional with **10+ years of hands-on experience** in designing, developing, and delivering scalable enterprise applications across Frontend, Backend, Cloud, and AI ecosystems.
 
-### 🗣️Let's talk about:
-★  JavaScript, React, AI, Machine Learning, IOT, Deep Learning, Blockchain (cryptocurrency), Hadoop, cloud computing and Latest Technology.
-Ⓒ ℗
+Specialized in **React.js, JavaScript, TypeScript, Node.js, Micro Frontends, Generative AI, LLM Integrations, and Agentic AI**.
 
-### 📝Feel free to contact me. Travel enthusiast and willing to relocate.
-### C: 898-970-2531   E: shailendrasethiya@gmail.com
+Passionate about building high-performance applications, designing scalable architectures, solving complex engineering challenges, and integrating intelligent AI-powered solutions.
 
-### Languages and Tools:
+### 💡 What I Do
 
-<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-<img align="left" alt="React" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" />
-<img align="left" alt="Node.js" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />
-<img align="left" alt="MongoDB" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png" />
-<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="GraphQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/graphql/graphql.png" />
-<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
-<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
-<img align="left" alt="Terminal" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />
+- 🏗️ Design scalable frontend architectures and enterprise applications.
+- ⚛️ Develop modern applications using React.js, Next.js, and TypeScript.
+- 🌐 Build backend services and REST APIs using Node.js and Express.js.
+- 🧩 Implement Micro Frontends and reusable component architectures.
+- 🤖 Build AI-powered applications using LLMs and Agentic AI.
+- 🧠 Work with RAG, AI Agents, LangChain, LangGraph, and MCP.
+- ☁️ Work with cloud technologies, CI/CD, and DevOps.
+- ⚡ Focus on performance optimization, scalability, security, and clean code.
 
+---
 
+## 🛠️ Technical Skills
 
+### Frontend Development
 
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,ts,js,html,css,tailwind,materialui" />
+</p>
+
+### Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,redis,graphql" />
+</p>
+
+### Generative AI & Agentic AI
+
+- Generative AI & LLM Integrations
+- Prompt Engineering
+- Retrieval-Augmented Generation (RAG)
+- AI Agents & Agentic AI Workflows
+- LangChain & LangGraph
+- Model Context Protocol (MCP)
+- AI-powered Application Development
+- GitHub Copilot & AI-assisted Development
+
+### Cloud, DevOps & Testing
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,docker,jenkins,git,github,bitbucket,vscode,postman,jest,python" />
+</p>
+
+- AWS & Cloud Technologies
+- Docker & CI/CD
+- Jenkins & GitHub Actions
+- Jest & React Testing Library
+- Cypress & Unit Testing
+- Agile, Scrum & Jira
+- System Design & Secure SDLC
+
+---
+
+## 🎯 Areas of Interest
+
+- Frontend Architecture & UI Engineering
+- Advanced React.js & Performance Optimization
+- Full-Stack Application Development
+- Generative AI & Agentic AI
+- LLM-powered Applications
+- Micro Frontends & Distributed Systems
+- Cloud Computing & System Design
+- AI-assisted Software Engineering
+
+---
+
+## 🌱 Currently Exploring
+
+- Advanced Agentic AI Architectures
+- Multi-Agent Systems
+- LLM Orchestration & RAG Pipelines
+- MCP-based Integrations
+- AI-powered Enterprise Applications
+- Modern Frontend Architecture
+
+---
+
+## 🤝 Let's Connect
+
+Always excited to connect with technology professionals, developers, architects, and AI enthusiasts.
+
+<p align="left">
+<a href="https://www.linkedin.com/in/shailendrasethiya/">
+<img src="https://img.shields.io/badge/LinkedIn-Shailendra%20Sethiya-blue?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:shailendrasethiya@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Get%20in%20Touch-red?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+</p>
+
+⭐ **Building scalable applications | Exploring intelligent systems | Engineering the future with AI**
