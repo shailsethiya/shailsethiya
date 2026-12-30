@@ -1,21 +1,32 @@
 # 👋 Hi, I'm Shailendra Sethiya
 
+<div align="center">
+
 <table>
 <tr>
-<td width="180" align="center">
-<img src="./BeautyPlus_20200404131352159_save.jpg" width="160" alt="Shailendra Sethiya" />
+<td align="center" valign="middle" width="220">
+<img src="./BeautyPlus_20200404131352159_save.jpg" width="190" alt="Shailendra Sethiya" />
 </td>
-<td>
+<td align="left" valign="middle">
+
 <h2>Senior Software Engineer | UI Architect</h2>
+
 <h3>MERN Stack Developer | Generative AI | Agentic AI</h3>
 
-Building scalable applications and intelligent digital experiences.
+**10+ Years of Experience**
+
+Enterprise Application Development | AI Engineering
+
+Building scalable applications, modern architectures, and intelligent digital experiences.
 
 <a href="https://www.linkedin.com/in/shailendrasethiya/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" /></a>
 <a href="mailto:shailendrasethiya@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" /></a>
+
 </td>
 </tr>
 </table>
+
+</div>
 
 ---
 
@@ -42,19 +53,19 @@ Passionate about building high-performance applications, designing scalable arch
 
 ## 🛠️ Technical Skills
 
-### Frontend Development
+### ⚛️ Frontend Development
 
 <p>
 <img src="https://skillicons.dev/icons?i=react,nextjs,redux,ts,js,html,css,tailwind,materialui" />
 </p>
 
-### Backend Development
+### 🌐 Backend Development
 
 <p>
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,redis,graphql" />
 </p>
 
-### Generative AI & Agentic AI
+### 🤖 Generative AI & Agentic AI
 
 - Generative AI & LLM Integrations
 - Prompt Engineering
@@ -65,7 +76,7 @@ Passionate about building high-performance applications, designing scalable arch
 - AI-powered Application Development
 - GitHub Copilot & AI-assisted Development
 
-### Cloud, DevOps & Testing
+### ☁️ Cloud, DevOps & Testing
 
 <p>
 <img src="https://skillicons.dev/icons?i=aws,docker,jenkins,git,github,bitbucket,vscode,postman,jest,python" />
